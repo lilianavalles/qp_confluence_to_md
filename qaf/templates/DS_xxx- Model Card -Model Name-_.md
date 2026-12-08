@@ -1,16 +1,16 @@
 # DS_xxx: Model Card <Model Name>_
 
-Completing this page
+> **Completing this page:**
+>
+> The **minimum requirement** for completing this page is to fill out the table below in the Specification section (this will feed into our Model Registry) **and to complete the remaining content in one of three ways:**
+>
+> * Fill out using the provided headings and sections
+> * Replace content with a link to a model card elsewhere (e.g. one in your code base using this template)
+> * Replace content with a link to other, equivalent documentation
+>
+> Then remove this tip before you save the page.
 
-The **minimum requirement** for completing this page is to fill out the table below in the Specification section (this will feed into our Model Registry) **and to complete the remaining content in one of three ways:**
-
-* Fill out using the provided headings and sections
-* Replace content with a link to a model card elsewhere (e.g. one in your code base using this template)
-* Replace content with a link to other, equivalent documentation
-
-Then remove this tip before you save the page.
-
-## Specification
+### Specification
 
 *This section contains top-level information about what the model is. The details of this section are in a table format so as to quickly give the reader the relevant information.*
 
@@ -24,7 +24,7 @@ Then remove this tip before you save the page.
 | Launch Date | Expected or Launch Date |
 | Version | Follow versioning format Major.Minor (e.g 1.1) |
 
-## Intended Use
+### Intended Use
 
 *This section goes into more detail about why the model was built and who it was for. This section can go into more depth than previous, but should still be as succinct as possible.*
 
@@ -36,7 +36,7 @@ Then remove this tip before you save the page.
 
 **Use cases out of scope:** Describe any potential use cases out of scope.
 
-## Data
+### Data
 
 *This section should provide basic details about the data used in and by the model. Any more detail should be provided in supplementary information, such as a DataSheet.*
 
@@ -54,7 +54,7 @@ Then remove this tip before you save the page.
 | **Testing:** | x% | Use this space to describe the testing data, expanding on the data overview |
 | **Validation:** | x% | Use this space to describe the validation data, expanding on the data overview |
 
-## Methodology and Training
+### Methodology and Training
 
 *This section should explain how the model was built to do what it does, including any justification where required. Lengthy debate or detail of particular methodology should be provided in user documentation and not in the model card.*
 
@@ -71,21 +71,22 @@ Then remove this tip before you save the page.
 **Alternative Methods Considered:**
 
 1. Option B
+
 2. Option C etc.
 
-### Training Methods:
+#### Training Methods:
 
 **Training Process:** Description of the model training process. Link to relevant code or repository used to create the model.
 
 **Hyperparameter/Fine Tuning:** *(optional)* Detail any additional processes to select appropriate hyperparameters or other types of fine tuning.
 
-## Evaluation and Performance
+### Evaluation and Performance
 
 *This section details how well the model performs.*
 
 *Note: The metrics and visual in this section is an example only and is not intended to indicate the evaluation methods and visuals you should use. Please adjust the types of metrics and visuals appropriately to suit requirements.*
 
-### Model Evaluation
+#### Model Evaluation
 
 **Evaluation Process:** How the model is evaluated.
 
@@ -105,12 +106,12 @@ Then remove this tip before you save the page.
 
 **Performance in Deployment**: Detail the performance of the model in deployment once monitoring is completed. State any considerations taken for the model inference time and provide the results in brief.
 
-### Ethical Considerations
+#### Ethical Considerations
 
 **Bias and fairness analysis:** Describe the approach for analysing error and the insights gained from them.
 
 **Implications for human safety:** Potential impact on human life, potential harm and safety and mitigation.
 
-### Caveats
+#### Caveats
 
 **Caveats and Limitations:** Describe here any important information or limitations (e.g. how will an NLP model handle changes in human language like new slang).

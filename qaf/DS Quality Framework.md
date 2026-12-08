@@ -1,11 +1,9 @@
 # DS Quality Framework
 
-trueINLINE
-
 |  |  |
 | --- | --- |
-| **Link** | page |
-| **Owner** | Owner ds\_qp |
+| **Link** |  |
+| **Owner** |  |
 
 **Quality** in data science refers to the structured and systematic process of ensuring that every aspect of a project—from setting up a team, understanding user needs, selecting the right methodology and building a tool through to generating outputs and communicating them for impact—is robust, reliable, and fit for purpose.
 
@@ -13,13 +11,13 @@ It involves selecting well-justified approaches, applying consistent standards, 
 
 This framework is a single point of reference for quality assurance and best practices throughout all stages of a data science project. It's how we do things around here. 
 
-# Start Here
+## Start Here
 
 *Pick the right amount of assurance for the job. This keeps effort proportionate to the project’s risk, complexity and impact.*
 
 * [🪜 Proportionate QA](./%F0%9F%AA%9C%20Proportionate%20QA.md)
 
-# Governance and Stakeholders
+## Governance and Stakeholders
 
 *Make sure the work is legitimate and clearly owned: who commissioned it, who’s involved, what they need, and how you’ll work together. This avoids drift and keeps decisions accountable.  ￼*
 
@@ -28,14 +26,14 @@ This framework is a single point of reference for quality assurance and best pra
 * [🤝 Stakeholder Engagement](./%F0%9F%A4%9D%20Stakeholder%20Engagement.md)
 * [📋 User Requirements](./%F0%9F%93%8B%20User%20Requirements.md)
 
-# Legality and Ethics
+## Legality and Ethics
 
 *Work within the rules and do the right thing: secure and lawful use of data, and fair, responsible methods and outputs. This builds trust and protects people.*
 
 * [🔐 Information Governance](./%F0%9F%94%90%20Information%20Governance.md)
 * [⚖️ Ethics & Fairness](./%E2%9A%96%EF%B8%8F%20Ethics%20%26%20Fairness.md)
 
-# Resources needed for delivery
+## Resources needed for delivery
 
 *Set the team up to succeed: the right skills, data access, and tools to deliver reliably and on time.*
 
@@ -43,7 +41,7 @@ This framework is a single point of reference for quality assurance and best pra
 * [📊 Data](./%F0%9F%93%8A%20Data.md)
 * [💻 Tools and Environment](./%F0%9F%92%BB%20Tools%20and%20Environment.md)
 
-# Analysis, Validation & Verification
+## Analysis, Validation & Verification
 
 *Choose sound methods and implement them well. Taken together these processes validate that we are addressing the real problem and verify that we're doing it correctly.*
 
@@ -52,16 +50,17 @@ This framework is a single point of reference for quality assurance and best pra
 * [👨‍💻 Coding Quality](./%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB%20Coding%20Quality.md)
 * [👀 Peer Review](./%F0%9F%91%80%20Peer%20Review.md)
 
-# Documentation, Dissemination & Impact
+## Impact, Dissemination & Documentation
 
-*Make the work understandable, visible and useful: clear docs, transparent methods, and communication that helps people apply the results.*
+*Make the work useful, understandable and visible: clarity on measurable benefits, useful docs, transparent methods, and communication that helps people apply the results.*
 
+* [💰Benefits Management](./%F0%9F%92%B0Benefits%20Management.md)
 * [📣 Communication & Marketing](./%F0%9F%93%A3%20Communication%20%26%20Marketing.md)
 * [🌐 Community Engagement](./%F0%9F%8C%90%20Community%20Engagement.md)
 * [📖 Documentation](./%F0%9F%93%96%20Documentation.md)
 * [🔎 Transparency](./%F0%9F%94%8E%20Transparency.md)
 
-# Project management & Continuous Improvement
+## Project management & Continuous Improvement
 
 *Plan but remain agile. Manage risks, learn as you go, and close down well so others can pick up and reuse.*
 
@@ -72,7 +71,7 @@ This framework is a single point of reference for quality assurance and best pra
 
 ---
 
-# References
+## References
 
 * The Aqua Book (guidance on producing quality analysis for government)
 
