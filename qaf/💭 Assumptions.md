@@ -25,15 +25,13 @@
 | MUST | * If the project is supporting decision-making, there is an up to date [Assumptions Log](./guidance/Assumptions%20Log%20Guide.md). |
 | SHOULD | * There are regular opportunities for stakeholders to challenge whether the assumptions seem appropriate. |
 
-#### Supporting guidance:
-
 [Assumptions Log Guide](./guidance/Assumptions%20Log%20Guide.md)
 
-[Uncertainty Toolkit for Analysts in Government](https://analystsuncertaintytoolkit.github.io/UncertaintyWeb/index.html)
+Uncertainty Toolkit for Analysts in Government
 
 ## Learning from experience
 
-The CPAS project _(internal Confluence link)_ used an assumptions log to record assumptions made during the life cycle of the project. This was a test case, and there were lessons learned. The main lessons are:
+The CPAS project used an assumptions log to record assumptions made during the life cycle of the project. This was a test case, and there were lessons learned. The main lessons are:
 
 * **Keep on top of the log**. Any assumption made relating to a project's direction, a choice of technique, data cleansing, feature engineering etc. should be logged as soon as it arises and becomes part of the project fabric.
 * **Populate extensively at the start** and update frequently. Many assumptions will be known off the bat. Log them and update them as testing the assumption progresses.

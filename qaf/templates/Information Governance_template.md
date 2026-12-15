@@ -11,22 +11,22 @@
 | Direction/Mandate  description | *The name and a short description of the direction or mandate which provides the legal basis for this work* |
 | Relevance | *Briefly explain why this direction is relevant to this work* |
 | Link to Direction or mandate | *[Insert link]* |
-| Guidance | [IG Guidance](../guidance/IG%20Guidance.md) |
+| Guidance | IG Guidance |
 
 | Data Protection Impact Assessment (DPIA) |
 | --- |
-| DPIA [Screening Questionnaire Completed](https://nhs.sharepoint.com/sites/CIG#ig-resources)? | Yes/No - delete as appropriate |
+| DPIA Screening Questionnaire Completed? | Yes/No - delete as appropriate |
 | Screening Outcome | Full DPIA required/Full DPIA not required - delete as appropriate |
 | Rationale for Decision |  |
 | DPIA Completed (if required)? | Yes/No/N/A - delete as appropriate |
 | DPIA Approved by DPO / Caldicott Guardian? | Yes/No/N/A - delete as appropriate |
 | Attach / Link DPIA | [Attach file / Insert link] |
-| Guidance | [DPIA Guidance](../guidance/DPIA%20Guidance.md)  [Universal information governance templates and FAQs](https://transform.england.nhs.uk/information-governance/guidance/universal-ig-templates-faqs/) |
+| Guidance | DPIA Guidance  [Universal information governance templates and FAQs](https://transform.england.nhs.uk/information-governance/guidance/universal-ig-templates-faqs/) |
 
 | Governance & Compliance |
 | --- |
 | Requirement | Evidence / Notes |
-| Project aligns with [UK GDPR & DPA 2018 principles](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/data-protection-principles/a-guide-to-the-data-protection-principles/) | Yes/No - delete as appropriate |
+| Project aligns with UK GDPR & DPA 2018 principles | Yes/No - delete as appropriate |
 | Project team IG mandatory training completed (last 12 months) | Yes/No - delete as appropriate |
 | [Caldicott Principles](https://www.gov.uk/government/publications/the-caldicott-principles) applied | Yes/No - delete as appropriate |
 | National Data Opt-Out applied / exemption documented | Yes/No/N/A - delete as appropriate |

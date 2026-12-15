@@ -18,8 +18,8 @@ Roadmap Guidance
 
 |  |  |
 | --- | --- |
-| Quarter | Usually we will plan out roadmaps at a quarterly granularity aligned to the Business Planning Cycle _(internal Confluence link)_.  Content for more distant quarters might be incomplete, tentative or not yet agreed in which case mark them '*indicative*'. |
-| TRL (end of Qtr) | What overall Technical Readiness Level _(internal Confluence link)_+Guide) are you aiming to reach at the end of the Quarter? |
+| Quarter | Usually we will plan out roadmaps at a quarterly granularity aligned to the Business Planning Cycle.  Content for more distant quarters might be incomplete, tentative or not yet agreed in which case mark them '*indicative*'. |
+| TRL (end of Qtr) | What overall Technical Readiness Level+Guide) are you aiming to reach at the end of the Quarter? |
 | Workstreams | Optional - create a column for each distinct workstream if this adds helpful organisation to your roadmap.  Workstreams might align to Epics used in Jira.  Examples: Data Access & Familiarisation; Model Build; Customer Engagement; Front End.  Smaller projects might just have one workstream.  Within each cell: a short goal line plus 2–4 key deliverables / milestones. Goals can convey overall ambition (e.g. 'improve model performance'). Deliverables should be specific and concrete (e.g. 'develop XGBoost model and produce a report on performance'). |
 
 This table always reflects the **current agreed roadmap.**

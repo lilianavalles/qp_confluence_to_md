@@ -34,7 +34,7 @@ Guidance
 Guidance
 > **Info:**
 >
-> The [MoSCoW method](https://en.wikipedia.org/wiki/MoSCoW_method) is a light touch way to clarify and prioritise requirements.  We will generally look to time-box delivery of phases of projects within the Business Planning Cycle _(internal Confluence link)_. So be disciplined in restricting 'Must' deliverables to those we have confidence in delivering within the current time box.
+> The MoSCoW method is a light touch way to clarify and prioritise requirements.  We will generally look to time-box delivery of phases of projects within the Business Planning Cycle. So be disciplined in restricting 'Must' deliverables to those we have confidence in delivering within the current time box.
 
 | Must Have |  |
 | --- | --- |

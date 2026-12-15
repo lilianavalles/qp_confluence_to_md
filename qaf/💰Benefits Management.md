@@ -29,7 +29,7 @@
 | SHOULD | State what the change will be compared against: a baseline, control group, matched sites or the prior trend. The aim is to choose a comparator that isolates the change to that introduced by the project, rather than other factors. |
 | SHOULD | Record risks, assumptions and dependencies identified during benefits work into the project's Risk Log and Assumptions Log. |
 | SHOULD | At closure, hand benefits monitoring to the Benefit Owner(s), recording the measures, data sources and next review date. |
-| COULD (recommended) | Run a Benefits or Theory of Change workshop to facilitate capture of benefits and understanding of delivery mechanisms and dependencies (see Benefits Hub _(internal Confluence link)_). |
+| COULD (recommended) | Run a Benefits or Theory of Change workshop to facilitate capture of benefits and understanding of delivery mechanisms and dependencies (see Benefits Hub). |
 | COULD | Ask a benefits lead from outside the project team to facilitate the workshop and support tracking. |
 | COULD | Record a confidence rating (high, medium or low) for the evidence behind each benefit. |
 | COULD | Track leading indicators, such as weekly active users or trusts live, alongside outcome measures that take longer to show. |
@@ -43,9 +43,7 @@
 * Benefits Log updated at the mid-project review and at closure, with a short note on what changed.
 * Benefits handover recorded on the Project Closure page.
 
-#### Supporting guidance:
-
-* Benefits Hub _(internal Confluence link)_: why benefits matter, the benefits lifecycle and where to start
+* Benefits Hub: why benefits matter, the benefits lifecycle and where to start
     + Benefits Framework: the 14 benefit categories, with worked examples and measures
     + Benefits Scoping Workshop: a 90-minute session plan for the light-touch route
     + Theory of Change: each component, from problem statement to impact

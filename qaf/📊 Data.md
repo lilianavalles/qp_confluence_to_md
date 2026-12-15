@@ -24,7 +24,7 @@
 | MUST | * Ensure all data processing complies with relevant information governance requirements. |
 | MUST | * Consider risks to data quality, consistency and availability across the project lifecycle, and plan mitigations accordingly. |
 | MUST | * Record assumptions regarding data completeness / coverage / units / filters applied. Consider actions required to verify such assumptions. |
-| SHOULD | * Consult and contribute to the Data Science Data Catalogue _(internal Confluence link)_ |
+| SHOULD | * Consult and contribute to the Data Science Data Catalogue |
 | SHOULD | * Understand and document the data’s lineage and any prior processing or transformation steps. |
 | SHOULD | * Locate and review relevant documentation, such as data dictionaries, user guides, and quality issue logs. |
 | SHOULD | * Put in place mechanisms to monitor data flows – particularly for regularly updated data – so issues are identified early. |
