@@ -2,3 +2,5 @@
 exported_md/
 __pycache__/
 .claude/
+.venv/
+.vscode/

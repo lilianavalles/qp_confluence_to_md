@@ -1,6 +1,8 @@
 # DS_xxx: Stakeholders_
 
-This table should be kept up to date throughout the project.  Include contact details for anyone external to NHSE.
+> **Info:**
+>
+> This table should be kept up to date throughout the project.  Include contact details for anyone external to NHSE.
 
 See [Role Descriptions Guide](../guidance/Role%20Descriptions%20Guide.md) for definitions of some of these roles.
 
@@ -18,7 +20,7 @@ See [Role Descriptions Guide](../guidance/Role%20Descriptions%20Guide.md) for d
 |  | Model Senior Responsible Officer |  |  |  |
 |  | Model Owner |  |  |  |
 
-#### Who to include:
+##### Who to include:
 
 * Core team members
 * Customers
