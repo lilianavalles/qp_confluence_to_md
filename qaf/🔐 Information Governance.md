@@ -27,12 +27,9 @@
 | SHOULD | * Engage with Information Asset Owner for each data asset to gain approval for  project’s specific use. |
 | SHOULD | * Consider if the project will create a new asset i.e., a new data set requiring an IAO. |
 
-#### Supporting guidance
-
-* IG in NHS England _(internal Confluence link)_
+* IG in NHS England
 * [Caldicott principles](https://www.gov.uk/government/publications/the-caldicott-principles)
 * [Transformation Directorate IG Guidance - Artificial Intelligence](https://transform.england.nhs.uk/information-governance/guidance/artificial-intelligence/)
-* [NHSE Data Protection Policy](https://nhs.sharepoint.com/sites/NationalPolicyRepository/SitePages/NHSE%20policies/Data%20Protection%20Policy.aspx)
-* [DPIA Guidance](./guidance/DPIA%20Guidance.md)
-* [IG Guidance](./guidance/IG%20Guidance.md)
-* [IG Resources](./guidance/IG%20Resources.md)
+* DPIA Guidance
+* IG Guidance
+* IG Resources

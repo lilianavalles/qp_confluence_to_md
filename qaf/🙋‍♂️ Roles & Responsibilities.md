@@ -19,6 +19,4 @@
 | SHOULD | * Identify specialist roles that require Subject Matter Expertise (SME) early in the project. |
 | COULD | * Assign optional roles such as Quality Lead (for larger projects and/or projects of greater complexity or business-criticality) |
 
-#### Supporting guidance
-
 See the [Roles Descriptions Guide](./guidance/Role%20Descriptions%20Guide.md) for more information on essential and and additional optional roles, and the [AQuA book guidance](https://www.gov.uk/guidance/the-aqua-book#roles) on 'Roles and the analytical lifecycle'.

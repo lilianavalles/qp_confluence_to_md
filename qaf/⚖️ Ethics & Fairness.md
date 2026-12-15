@@ -12,10 +12,8 @@
 
 | MSC | Good Practice |
 | --- | --- |
-| SHOULD | * Work through the resources on the Ethics Hub _(internal Confluence link)_ page, covering:  <br>- **Fairness** - How have you or how will you ensure that your project/tool/product/algorithm is accessible, equitable and inclusive?  <br>- **Transparency** - Have you ensured that, or do you have a plan to make, your work visible and explainable?  <br>- **Value-adding** - How have you or how will you ensure that your project/tool/product/algorithm adds value and has clear benefits whilst respecting human-autonomy and the environment?  <br>- **Reliable** - Is your project/tool/product/algorithm accurate, consistent and reliable? |
-| SHOULD | Complete an Ethics Statement using resources on the Ethics Hub _(internal Confluence link)_ page |
-| SHOULD | Complete a Data Hazards Assessment _(internal Confluence link)_, and ensure any identified risks/issues are logged and acted upon where necessary. |
+| SHOULD | * Work through the resources on the Ethics Hub page, covering:  <br>- **Fairness** - How have you or how will you ensure that your project/tool/product/algorithm is accessible, equitable and inclusive?  <br>- **Transparency** - Have you ensured that, or do you have a plan to make, your work visible and explainable?  <br>- **Value-adding** - How have you or how will you ensure that your project/tool/product/algorithm adds value and has clear benefits whilst respecting human-autonomy and the environment?  <br>- **Reliable** - Is your project/tool/product/algorithm accurate, consistent and reliable? |
+| SHOULD | Complete an Ethics Statement using resources on the Ethics Hub page |
+| SHOULD | Complete a Data Hazards Assessment, and ensure any identified risks/issues are logged and acted upon where necessary. |
 
-#### Supporting guidance:
-
-[Legality, Ethics, Fairness & Safety Resources](./guidance/Legality%2C%20Ethics%2C%20Fairness%20%26%20Safety%20Resources.md)
+Legality, Ethics, Fairness & Safety Resources

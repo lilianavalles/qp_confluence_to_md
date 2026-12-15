@@ -27,4 +27,4 @@
 
 See the [Role Descriptions Guide](./guidance/Role%20Descriptions%20Guide.md) for a detailed explanation of a commissioner and other roles.
 
-Use the stakeholders template to define additional roles. 
+Use the stakeholders template to define additional roles.

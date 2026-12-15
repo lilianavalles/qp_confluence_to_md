@@ -16,9 +16,9 @@ Guidance
 
 | Column | Description |
 | --- | --- |
-| **Data Source** | Name / common identifier for the data source. Ideally link to an entry on the DS Data Catalogue _(internal Confluence link)_ (create or update an entry if needed). |
+| **Data Source** | Name / common identifier for the data source. Ideally link to an entry on the DS Data Catalogue (create or update an entry if needed). |
 | **Status** | One of:   * Under consideration * In use * Not suitable / relevant |
-| **Data Description** | Describe important details like:   * What the dataset contains * Time / geographic coverage and granularity * where it is stored, its coverage, how often it is updated, and any relevant links to documentation and metadata.   **Note:**be brief here and link to an entry in the DS Data Catalogue _(internal Confluence link)_ or other authoritative source. |
+| **Data Description** | Describe important details like:   * What the dataset contains * Time / geographic coverage and granularity * where it is stored, its coverage, how often it is updated, and any relevant links to documentation and metadata.   **Note:**be brief here and link to an entry in the DS Data Catalogue or other authoritative source. |
 | **Data Quality** | Briefly summarise and/or link to other evidence demonstrating quality of data relevant to intended use in this project. |
 | **Source Appropriateness** | Explain why the selected data source is appropriate for this project. Highlight  relevance, reliability, completeness, and how well it meets analytical or operational needs.  Where data sources were considered but not used, document the rationale for their exclusion.  **Note:** Where you are making assumptions about the data (for example, relating to availability, quality, coverage, completeness) ensure that these are recorded in an [Assumptions Log](../%F0%9F%92%AD%20Assumptions.md). |
 | **Data Access / Acquisition** | Describe how data will be accessed / acquired.  Describe any process that must be followed for new team members to access data.  Record any practical limitations on data use (for example, if data must remain in a specific environment).  Describe any arrangements for regular data provision / refresh.  **Note:** [Information Governance](../%F0%9F%94%90%20Information%20Governance.md) documentation such as relating to IAO approvals, contractual arrangements, data sharing agreements, DPIAs etc. should be recorded in separate IG pages.  **Note:** Record any risks around on data access in a [Risk Log](../%E2%9A%A0%EF%B8%8F%20Risk%20Management.md). |
@@ -42,4 +42,4 @@ Guidance
 >
 > Record here the approach taken to linking across data assets, whether through a bespoke approach in this project or utilising other services such as Master Patient Index, Subject of Care Index or Pseudo IDs available in the analytical platform being used.
 >
-> You may want to consult the Data Linkage Hub _(internal Confluence link)_ for advice on approaches to data linkage.
+> You may want to consult the Data Linkage Hub for advice on approaches to data linkage.

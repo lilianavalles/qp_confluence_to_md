@@ -78,4 +78,4 @@ However, there are stages of the project where some parts of Quality Assurance w
 
 ### How to run a QA meeting
 
-How to run an Analytical Quality Assurance Meeting _(internal Confluence link)_
+How to run an Analytical Quality Assurance Meeting
