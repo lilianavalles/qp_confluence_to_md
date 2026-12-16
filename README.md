@@ -87,3 +87,11 @@ This redacts internal/excluded links and applies custom text rewrites defined in
 ### 7. Final Manual Review
 
 Review the generated files in `./qaf/` to check for any remaining phrasing adjustments, formatting quirks, or references specific to internal teams or reports.
+#### Manual Corrections
+•	Ensure the mkdocs.yml file on the website repo
+•	Manually fix those pages with weird formatting: Role Descriptions Guide needs <br><br>, <ul><li> and </li><li> HTML lists inside Markdown table cells render with proper bullet indentation and spacing
+•	The Assumptions Log Guide, Risk log template are all wrong, it needs htmls fixing as well. An LLM can do it for you, or simply keep the original file and amend directly on the website repo.
+•	The project closure template can do with removing ### from first paragraph, the same as lessons learnt. Also, the project closure template on the last section needs to manually amend to add the boxes of checklist
+•	The DS Quality Framework templates isn’t created by the script and needs to be amended manually directly on the repo.
+Add more to the list as you find them.
+
